@@ -19,7 +19,7 @@ import {
     SunoApiResponseData
 } from "./types.js";
 
-dotenv.config({ path: '../config.env' }); // Load .env from parent directory
+dotenv.config({ path: './config.env' }); // Load .env from current directory
 
 // --- Suno API Configuration ---
 const SUNO_API_KEY = process.env.SunoKey;

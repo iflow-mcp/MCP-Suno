@@ -1,8 +1,11 @@
 {
-  "name": "suno-mcp-server",
+  "name": "@iflow-mcp/MCP-Suno",
   "version": "0.1.0",
   "description": "MCP server for generating music with Suno API",
   "main": "build/index.js",
+  "bin": {
+    "MCP-Suno": "build/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",
